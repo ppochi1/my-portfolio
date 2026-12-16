@@ -39,7 +39,36 @@ themeToggle.addEventListener("click", () => {
   store.set("theme", next);
 });
 
-/* 4. Highlight the nav link of the section in view */
+/* 4. Typing effect for the hero role */
+const typingText = document.getElementById("typingText");
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const phrases = ["BSIT Student", "Aspiring Web Developer"];
+  let phraseIndex = 0;
+  let characterIndex = 0;
+  let deleting = false;
+
+  function typeNextCharacter() {
+    const phrase = phrases[phraseIndex];
+    characterIndex += deleting ? -1 : 1;
+    typingText.textContent = phrase.slice(0, characterIndex);
+
+    let delay = deleting ? 55 : 100;
+    if (!deleting && characterIndex === phrase.length) {
+      deleting = true;
+      delay = 1300;
+    } else if (deleting && characterIndex === 0) {
+      deleting = false;
+      phraseIndex = (phraseIndex + 1) % phrases.length;
+      delay = 300;
+    }
+
+    window.setTimeout(typeNextCharacter, delay);
+  }
+
+  typeNextCharacter();
+}
+
+/* 5. Highlight the nav link of the section in view */
 const links = [...menu.querySelectorAll("a")];
 const sections = links.map(a => document.querySelector(a.getAttribute("href")));
 const observer = new IntersectionObserver(entries => {
@@ -51,7 +80,7 @@ const observer = new IntersectionObserver(entries => {
 }, { rootMargin: "-45% 0px -50% 0px" });
 sections.forEach(s => s && observer.observe(s));
 
-/* 5. Project filter */
+/* 6. Project filter */
 const filterButtons = document.querySelectorAll(".filter");
 const projectCards = document.querySelectorAll("#cards .card");
 
@@ -63,7 +92,28 @@ filterButtons.forEach(btn => {
   });
 });
 
-/* 6. Contact form validation (opens the visitor's email app with the message) */
+/* 7. Project details modal */
+const projectModal = document.getElementById("projectModal");
+const projectModalTitle = document.getElementById("projectModalTitle");
+const projectModalType = document.getElementById("projectModalType");
+const projectModalDescription = document.getElementById("projectModalDescription");
+
+document.querySelectorAll(".project-details").forEach(button => {
+  button.addEventListener("click", () => {
+    const card = button.closest(".card");
+    projectModalTitle.textContent = card.querySelector("h3").textContent;
+    projectModalType.textContent = card.dataset.type === "web" ? "Website project" : "School project";
+    projectModalDescription.textContent = card.querySelector(".card__body p").textContent;
+    projectModal.showModal();
+  });
+});
+
+document.querySelector(".project-modal__close").addEventListener("click", () => projectModal.close());
+projectModal.addEventListener("click", event => {
+  if (event.target === projectModal) projectModal.close();
+});
+
+/* 8. Contact form validation (opens the visitor's email app with the message) */
 const form = document.getElementById("contactForm");
 const status = document.getElementById("formStatus");
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;

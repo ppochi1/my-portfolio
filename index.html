@@ -41,11 +41,12 @@
         <div class="hero__text">
           <p class="muted">Hello, I'm</p>
           <h1>Paul Vincent C. Tan</h1>
-          <p class="hero__role">BSIT Student &amp; Aspiring Web Developer</p>
+          <p class="hero__role"><span id="typingText" aria-hidden="true">BSIT Student &amp; Aspiring Web Developer</span><span class="typing-cursor" aria-hidden="true"></span><span class="visually-hidden">BSIT Student and aspiring web developer</span></p>
           <p class="hero__lead">I'm an information technology student who enjoys turning ideas into clean, simple, and working websites.</p>
           <div class="btn-row">
             <a href="#about" class="btn btn--solid">Learn more</a>
             <a href="#contact" class="btn btn--line">Contact me</a>
+            <a href="Paul-Vincent-Tan-CV.pdf" class="btn btn--line" download>Download CV</a>
           </div>
           <ul class="socials" aria-label="Social links">
             <li><a href="https://www.instagram.com/pxxly_t" target="_blank" rel="noopener" aria-label="Instagram">IG</a></li>
@@ -119,7 +120,7 @@
             <div class="card__body">
               <h3>Personal portfolio</h3>
               <p>My IT 110 portfolio website, built with HTML, CSS, and JavaScript and deployed online.</p>
-              <a href="#" class="link" target="_blank" rel="noopener">View site</a>
+              <button type="button" class="link project-details">View details</button>
             </div>
           </article>
           <article class="card" data-type="web">
@@ -127,7 +128,7 @@
             <div class="card__body">
               <h3>Project title 2</h3>
               <p>Short description of what this website does and the tools you used to build it.</p>
-              <a href="#" class="link" target="_blank" rel="noopener">View site</a>
+              <button type="button" class="link project-details">View details</button>
             </div>
           </article>
           <article class="card" data-type="school">
@@ -135,7 +136,7 @@
             <div class="card__body">
               <h3>Project title 3</h3>
               <p>Short description of a school activity or class project you are proud of.</p>
-              <a href="#" class="link" target="_blank" rel="noopener">View project</a>
+              <button type="button" class="link project-details">View details</button>
             </div>
           </article>
           <article class="card" data-type="school">
@@ -143,11 +144,21 @@
             <div class="card__body">
               <h3>Project title 4</h3>
               <p>Short description of another project, its purpose, and what you learned.</p>
-              <a href="#" class="link" target="_blank" rel="noopener">View project</a>
+              <button type="button" class="link project-details">View details</button>
             </div>
           </article>
         </div>
       </div>
+      <dialog id="projectModal" class="project-modal" aria-labelledby="projectModalTitle" aria-describedby="projectModalDescription">
+        <div class="project-modal__header">
+          <div>
+            <p id="projectModalType" class="project-modal__type"></p>
+            <h2 id="projectModalTitle"></h2>
+          </div>
+          <button type="button" class="icon-btn project-modal__close" aria-label="Close project details">&times;</button>
+        </div>
+        <p id="projectModalDescription"></p>
+      </dialog>
     </section>
 
     <!-- CERTIFICATES (temporary, to be updated) -->
