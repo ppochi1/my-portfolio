@@ -94,21 +94,25 @@ figure { margin: 0; }
 .section--alt .photo-frame--soft { background: var(--bg); }
 
 /* ---------- About ---------- */
+.about { background: linear-gradient(135deg, var(--surface), var(--bg) 48%, color-mix(in srgb, var(--soft) 24%, var(--bg))); }
 .about__heading { display: flex; align-items: baseline; gap: 1.25rem; margin-bottom: 2.5rem; padding-bottom: .9rem; border-bottom: 1px solid var(--line); }
 .about__eyebrow { margin: 0; color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .about__heading h2 { margin: 0; font-size: clamp(2rem, 4vw, 3rem); }
-.about__grid { display: grid; grid-template-columns: minmax(190px, .65fr) minmax(0, 1.35fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; }
-.about__photo .photo-frame { aspect-ratio: 4 / 5; max-width: 320px; margin: 0; border-radius: 12px; }
-.about__intro { max-width: 68ch; font-size: 1.05rem; line-height: 1.8; }
-.about__facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0 2.25rem; padding: 1rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.about__facts div { min-width: 0; }
+.about__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3rem); align-items: stretch; }
+.about__intro { max-width: 68ch; padding-left: 1rem; border-left: 2px solid var(--accent); font-size: 1.1rem; line-height: 1.8; }
+.about__facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; margin: 1.5rem 0 0; padding: 0; }
+.about__facts div { min-width: 0; padding: .8rem .9rem; background: color-mix(in srgb, var(--surface) 78%, transparent); border: 1px solid var(--line); border-radius: 8px; }
+.about__facts div:last-child { grid-column: 1 / -1; }
 .about__facts dt { margin-bottom: .35rem; color: var(--muted); font-size: .75rem; }
 .about__facts dd { margin: 0; font-size: .86rem; font-weight: 700; overflow-wrap: anywhere; }
-.about__education h3 { margin: 0 0 .8rem; font-size: 1.15rem; }
-.timeline { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
-.timeline li { display: grid; grid-template-columns: minmax(8rem, .45fr) minmax(0, 1fr); grid-template-areas: "year title" "year description"; gap: .2rem 1rem; padding: .85rem 0; border-bottom: 1px solid var(--line); }
+.about__education { min-width: 0; padding: clamp(1.25rem, 3vw, 2rem); background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: var(--radius); }
+.about__education-kicker { margin: 0 0 .35rem; color: var(--accent); font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.about__education h3 { margin: 0 0 1rem; font-size: 1.4rem; }
+.timeline { list-style: none; padding: 0; margin: 0; }
+.timeline li { display: grid; grid-template-columns: minmax(8rem, .45fr) minmax(0, 1fr); grid-template-areas: "year title" "year description"; gap: .2rem 1rem; padding: .85rem 0; border-top: 1px solid var(--line); }
 .t-title { grid-area: title; font-weight: 700; }
-.t-year { grid-area: year; color: var(--muted); font-size: .82rem; }
+.t-year { grid-area: year; justify-self: start; align-self: start; padding: .28rem .5rem; color: var(--muted); background: var(--bg); border-radius: 5px; font-size: .7rem; font-weight: 700; white-space: nowrap; }
+.timeline li:first-child .t-year { color: var(--ink); background: var(--soft); }
 .timeline li span:last-child { grid-area: description; color: var(--muted); font-size: .88rem; }
 
 /* ---------- Skills ---------- */
@@ -178,9 +182,7 @@ figure { margin: 0; }
   .hero__grid, .about__grid, .skills__grid, .contact__grid { grid-template-columns: 1fr; }
   .hero__photo { order: -1; }
   .photo-frame { max-width: 280px; }
-  .about__photo .photo-frame { aspect-ratio: 1; max-width: 280px; }
   .about__facts { grid-template-columns: 1fr 1fr; }
-  .about__facts div:last-child { grid-column: 1 / -1; }
   .cards, .cards--3 { grid-template-columns: 1fr; }
   .section { padding: 4rem 0; }
 }
