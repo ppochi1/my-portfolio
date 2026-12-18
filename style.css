@@ -137,6 +137,9 @@ figure { margin: 0; }
 .project-modal__type { margin-bottom: .4rem; color: var(--accent); font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .project-modal__close { flex: 0 0 auto; }
 #projectModalDescription { margin-bottom: 0; color: var(--muted); }
+.certificate-modal { width: min(1000px, calc(100% - 2rem)); max-width: calc(100% - 2rem); }
+.certificate-modal__close { flex: 0 0 auto; }
+#certificatePreview { display: block; max-width: 100%; max-height: min(65vh, 520px); width: auto; height: auto; margin-inline: auto; object-fit: contain; }
 .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem; }
 .cards--3 { grid-template-columns: repeat(3, 1fr); }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }

@@ -113,6 +113,26 @@ projectModal.addEventListener("click", event => {
   if (event.target === projectModal) projectModal.close();
 });
 
+/* Certificate preview modal */
+const certificateModal = document.getElementById("certificateModal");
+const certificateModalTitle = document.getElementById("certificateModalTitle");
+const certificatePreview = document.getElementById("certificatePreview");
+
+document.querySelectorAll(".cert .link").forEach(link => {
+  link.addEventListener("click", event => {
+    event.preventDefault();
+    certificateModalTitle.textContent = link.closest(".cert").querySelector("h3").textContent;
+    certificatePreview.src = link.href;
+    certificatePreview.alt = `${certificateModalTitle.textContent} full-size preview`;
+    certificateModal.showModal();
+  });
+});
+
+document.querySelector(".certificate-modal__close").addEventListener("click", () => certificateModal.close());
+certificateModal.addEventListener("click", event => {
+  if (event.target === certificateModal) certificateModal.close();
+});
+
 /* 8. Contact form validation (opens the visitor's email app with the message) */
 const form = document.getElementById("contactForm");
 const status = document.getElementById("formStatus");
