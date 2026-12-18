@@ -42,7 +42,7 @@ themeToggle.addEventListener("click", () => {
 /* 4. Typing effect for the hero role */
 const typingText = document.getElementById("typingText");
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const phrases = ["BSIT Student", "Aspiring Web Developer"];
+  const phrases = ["BSIT Student", "Web & Visual Design"];
   let phraseIndex = 0;
   let characterIndex = 0;
   let deleting = false;
@@ -102,7 +102,7 @@ document.querySelectorAll(".project-details").forEach(button => {
   button.addEventListener("click", () => {
     const card = button.closest(".card");
     projectModalTitle.textContent = card.querySelector("h3").textContent;
-    projectModalType.textContent = card.dataset.type === "web" ? "Website project" : "School project";
+    projectModalType.textContent = card.dataset.type === "web" ? "Web project" : "Visual design project";
     projectModalDescription.textContent = card.querySelector(".card__body p").textContent;
     projectModal.showModal();
   });
@@ -141,7 +141,7 @@ form.addEventListener("submit", e => {
   const { name, email, message } = form.elements;
   const subject = encodeURIComponent(`Portfolio message from ${name.value.trim()}`);
   const body = encodeURIComponent(`${message.value.trim()}\n\nFrom: ${name.value.trim()} (${email.value.trim()})`);
-  window.location.href = `mailto:youremail@gmail.com?subject=${subject}&body=${body}`;
+  window.location.href = `mailto:akoshepaul123@gmail.com?subject=${subject}&body=${body}`;
   status.textContent = "Opening your email app. Thank you for reaching out!";
   form.reset();
 });

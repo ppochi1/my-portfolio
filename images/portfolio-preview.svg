@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Personal portfolio website preview</title>
+  <desc id="desc">A clean portfolio page mockup with a profile introduction, navigation, and featured work.</desc>
+  <rect width="1200" height="750" fill="#e9eff0"/>
+  <rect x="76" y="58" width="1048" height="634" rx="12" fill="#ffffff"/>
+  <rect x="76" y="58" width="1048" height="56" rx="12" fill="#f8faf9"/>
+  <path d="M76 102h1048" stroke="#dbe4e5"/>
+  <circle cx="105" cy="86" r="7" fill="#285d68"/>
+  <text x="125" y="92" fill="#1d303a" font-family="Arial,sans-serif" font-size="16" font-weight="700">PVT</text>
+  <text x="758" y="91" fill="#5e6d74" font-family="Arial,sans-serif" font-size="13">ABOUT</text>
+  <text x="837" y="91" fill="#5e6d74" font-family="Arial,sans-serif" font-size="13">WORK</text>
+  <text x="905" y="91" fill="#5e6d74" font-family="Arial,sans-serif" font-size="13">SKILLS</text>
+  <rect x="976" y="73" width="113" height="28" rx="4" fill="#285d68"/>
+  <text x="995" y="92" fill="#ffffff" font-family="Arial,sans-serif" font-size="11" font-weight="700">CONTACT</text>
+  <text x="136" y="205" fill="#285d68" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">INFORMATION TECHNOLOGY</text>
+  <text x="136" y="270" fill="#1d303a" font-family="Georgia,serif" font-size="48" font-weight="700">Paul Vincent C. Tan</text>
+  <text x="138" y="316" fill="#5e6d74" font-family="Arial,sans-serif" font-size="19">Web development &amp; visual design</text>
+  <text x="138" y="366" fill="#5e6d74" font-family="Arial,sans-serif" font-size="15">Creating thoughtful digital experiences and clear</text>
+  <text x="138" y="391" fill="#5e6d74" font-family="Arial,sans-serif" font-size="15">visual materials for people and communities.</text>
+  <rect x="138" y="430" width="146" height="43" rx="4" fill="#285d68"/>
+  <text x="162" y="457" fill="#ffffff" font-family="Arial,sans-serif" font-size="13" font-weight="700">VIEW SELECTED WORK</text>
+  <rect x="814" y="164" width="230" height="284" rx="8" fill="#dce5e7"/>
+  <rect x="840" y="188" width="178" height="236" rx="6" fill="#b8d1d2"/>
+  <circle cx="929" cy="267" r="59" fill="#e6c9a1"/>
+  <path d="M840 337c33-35 65-42 94-16 31-28 55-20 84 1v102H840z" fill="#285d68"/>
+  <path d="M840 367c42-17 84-17 178 0M840 389c55-14 112-14 178 0" fill="none" stroke="#dcebed" stroke-width="5" opacity=".8"/>
+  <text x="136" y="560" fill="#1d303a" font-family="Georgia,serif" font-size="24" font-weight="700">Selected work</text>
+  <rect x="136" y="584" width="282" height="75" rx="5" fill="#f3f5f6" stroke="#dbe4e5"/>
+  <rect x="434" y="584" width="282" height="75" rx="5" fill="#f3f5f6" stroke="#dbe4e5"/>
+  <rect x="732" y="584" width="282" height="75" rx="5" fill="#f3f5f6" stroke="#dbe4e5"/>
+  <rect x="153" y="600" width="57" height="43" rx="3" fill="#c6d9d9"/>
+  <rect x="451" y="600" width="57" height="43" rx="3" fill="#dfc99e"/>
+  <rect x="749" y="600" width="57" height="43" rx="3" fill="#9dbfc0"/>
+  <text x="223" y="612" fill="#1d303a" font-family="Arial,sans-serif" font-size="12" font-weight="700">Portfolio website</text>
+  <text x="223" y="632" fill="#5e6d74" font-family="Arial,sans-serif" font-size="10">Web design</text>
+  <text x="521" y="612" fill="#1d303a" font-family="Arial,sans-serif" font-size="12" font-weight="700">Tourism infographic</text>
+  <text x="521" y="632" fill="#5e6d74" font-family="Arial,sans-serif" font-size="10">Visual communication</text>
+  <text x="819" y="612" fill="#1d303a" font-family="Arial,sans-serif" font-size="12" font-weight="700">Digital brochure</text>
+  <text x="819" y="632" fill="#5e6d74" font-family="Arial,sans-serif" font-size="10">Editorial layout</text>
+</svg>
