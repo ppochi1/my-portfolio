@@ -129,6 +129,12 @@ document.querySelectorAll(".cert .link").forEach(link => {
 });
 
 document.querySelector(".certificate-modal__close").addEventListener("click", () => certificateModal.close());
+certificateModal.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    event.preventDefault();
+    certificateModal.close();
+  }
+});
 certificateModal.addEventListener("click", event => {
   if (event.target === certificateModal) certificateModal.close();
 });

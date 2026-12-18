@@ -138,7 +138,11 @@ figure { margin: 0; }
 .project-modal__close { flex: 0 0 auto; }
 #projectModalDescription { margin-bottom: 0; color: var(--muted); }
 .certificate-modal { width: min(1000px, calc(100% - 2rem)); max-width: calc(100% - 2rem); }
-.certificate-modal__close { flex: 0 0 auto; }
+.certificate-modal__close { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: .4rem; min-width: 88px; min-height: 40px; padding: .45rem .8rem; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 999px; font: 700 .88rem var(--sans); cursor: pointer; }
+.certificate-modal__close span { font-size: 1.35rem; line-height: 1; }
+.certificate-modal__close:hover { background: var(--accent); color: #fff; }
+:root[data-theme="dark"] .certificate-modal__close:hover { color: #123B36; }
+.certificate-modal__hint { margin: .3rem 0 1rem; color: var(--muted); font-size: .8rem; }
 #certificatePreview { display: block; max-width: 100%; max-height: min(65vh, 520px); width: auto; height: auto; margin-inline: auto; object-fit: contain; }
 .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem; }
 .cards--3 { grid-template-columns: repeat(3, 1fr); }
